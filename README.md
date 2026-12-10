@@ -4,6 +4,7 @@
 
 Hi, I'm Thijn Figo Köhne, a student from the Netherlands. I mostly vibe-code small web and desktop tools for myself and for school (an image dithering app, a note viewer, a study planner, a paper crawler, some Balatro mods).
 
+- **Currently:** Hilt — a learning and notes app for college students, built in Rust with SwiftUI for macOS/iOS and Dioxus for Android and Windows
 - **Site:** [thijnperd.github.io](https://thijnperd.github.io/) — my main projects
 - **Stack:** JavaScript/TypeScript, Python, and HTML/CSS, with some Electron and Rust mixed in
 - **Contact:** If something breaks, open an issue on any repo
