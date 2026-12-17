@@ -1,12 +1,12 @@
+# Thijn Köhne
+
 <a href="https://thijnperd.github.io/writing/little-pierre/" title="Meet Little Pierre">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pierre/stars.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/pierre/cool.png" />
-    <img align="right" width="104" alt="Little Pierre" src="./assets/pierre/cool.png" />
+    <img align="right" width="88" alt="Little Pierre" src="./assets/pierre/cool.png" />
   </picture>
 </a>
-
-# Thijn Köhne
 
 ![Student & software developer in the Netherlands · Local-first desktop, web & graphics tools · TypeScript · Rust · Python · GLSL · With Little Pierre on the desk](https://readme-typing-svg.demolab.com/?lines=Student+%26+software+developer+in+the+Netherlands;Local-first+desktop%2C+web+%26+graphics+tools;TypeScript+%C2%B7+Rust+%C2%B7+Python+%C2%B7+GLSL;With+Little+Pierre+on+the+desk&font=Inter&size=19&color=2F81F7&width=520&height=44&duration=3000&pause=1200)
 
@@ -75,7 +75,7 @@ Hi, I'm Thijn Figo Köhne, a student and software developer from the Netherlands
 
 ## On the desk
 
-<img align="right" width="100" alt="Little Pierre working on a laptop" src="./assets/pierre/laptop.png" />
+<img align="right" width="92" alt="Little Pierre working on a laptop" src="./assets/pierre/laptop.png" />
 
 - **Languages:** TypeScript / JavaScript, Python, Rust, HTML/CSS, GLSL
 - **Graphics & Apps:** Three.js / WebGL2, Canvas 2D, custom dithering shaders, Electron, SwiftUI & Dioxus, CLI / TUI & MCP tools
